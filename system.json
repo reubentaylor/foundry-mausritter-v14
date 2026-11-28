@@ -155,9 +155,9 @@
     "distance": 1
   },
   "primaryTokenAttribute": "health",
-  "url": "https://github.com/Futil/foundry-mausritter",
-  "manifest": "https://raw.githubusercontent.com/Futil/foundry-mausritter/v10/system.json",
-  "download": "https://github.com/Futil/foundry-mausritter/archive/v10.zip",
+  "url": "https://github.com/reubentaylor/foundry-mausritter-v14",
+"manifest": "https://raw.githubusercontent.com/reubentaylor/foundry-mausritter-v14/main/system.json",
+"download": "https://github.com/reubentaylor/foundry-mausritter-v14/archive/refs/heads/main.zip",
   "license": "LICENSE.txt",
   "id": "mausritter",
   "authors": [
