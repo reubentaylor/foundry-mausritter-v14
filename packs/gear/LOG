@@ -1,0 +1,21 @@
+2026/09/12-06:48:29.342 82f4 Recovering log #23
+2026/09/12-06:48:29.351 82f4 Delete type=0 #23
+2026/09/12-06:48:29.351 82f4 Delete type=3 #22
+2026/09/12-23:10:31.928 9768 Level-0 table #27: started
+2026/09/12-23:10:31.928 9768 Level-0 table #27: 0 bytes OK
+2026/09/12-23:10:31.928 9768 Delete type=0 #25
+2026/09/12-23:10:31.928 9768 Manual compaction at level-0 from '!items!0kVNBhOCRAWetQGb' @ 72057594037927935 : 1 .. '!items!zo3tuzkhjPuYkAOG' @ 0 : 0; will stop at '!items!zo3tuzkhjPuYkAOG' @ 146 : 1
+2026/09/12-23:10:31.928 9768 Compacting 1@0 + 0@1 files
+2026/09/12-23:10:31.937 9768 Generated table #28@0: 73 keys, 18086 bytes
+2026/09/12-23:10:31.937 9768 Compacted 1@0 + 0@1 files => 18086 bytes
+2026/09/12-23:10:31.937 9768 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/09/12-23:10:31.937 9768 Delete type=2 #7
+2026/09/12-23:10:31.943 9768 Manual compaction at level-0 from '!items!zo3tuzkhjPuYkAOG' @ 146 : 1 .. '!items!zo3tuzkhjPuYkAOG' @ 0 : 0; will stop at (end)
+2026/09/12-23:10:31.947 9768 Manual compaction at level-1 from '!items!0kVNBhOCRAWetQGb' @ 72057594037927935 : 1 .. '!items!zo3tuzkhjPuYkAOG' @ 0 : 0; will stop at '!items!zo3tuzkhjPuYkAOG' @ 146 : 1
+2026/09/12-23:10:31.947 9768 Compacting 1@1 + 1@2 files
+2026/09/12-23:10:31.947 9768 Generated table #29@1: 73 keys, 18086 bytes
+2026/09/12-23:10:31.947 9768 Compacted 1@1 + 1@2 files => 18086 bytes
+2026/09/12-23:10:31.947 9768 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/09/12-23:10:31.947 9768 Delete type=2 #5
+2026/09/12-23:10:31.947 9768 Delete type=2 #28
+2026/09/12-23:10:31.959 9768 Manual compaction at level-1 from '!items!zo3tuzkhjPuYkAOG' @ 146 : 1 .. '!items!zo3tuzkhjPuYkAOG' @ 0 : 0; will stop at (end)
